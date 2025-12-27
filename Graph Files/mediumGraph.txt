@@ -1,0 +1,64 @@
+A B
+B X
+X V
+V E
+E F
+F X
+D I
+X D 
+C D 
+
+
+Y t
+Y f 
+t m
+m j
+j k
+f k
+l n
+j n
+l j 
+
+
+a b 
+a c 
+a u 
+u c 
+u b
+b c 
+b d 
+d g
+d h 
+d w 
+d e
+d v 
+g h
+h i 
+
+x p
+q y 
+q p
+y p
+p o 
+o z 
+
+G H 
+G J 
+H J 
+J K 
+H K 
+K O
+O N 
+K P 
+P Q 
+Q M 
+P S 
+S R 
+M R 
+R r 
+r s 
+M U 
+U Z 
+
+L T 
+T W

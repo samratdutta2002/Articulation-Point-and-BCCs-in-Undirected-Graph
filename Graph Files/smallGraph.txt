@@ -1,0 +1,14 @@
+A B
+B D
+D E
+E C
+C B
+C D
+B F
+A G
+F G
+F H
+F I
+H I
+I J
+K L
